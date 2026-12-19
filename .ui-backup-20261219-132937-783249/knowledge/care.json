@@ -1,0 +1,382 @@
+{
+  "Apple___Apple_scab": {
+    "condition": "Apple scab",
+    "category": "Fungal",
+    "signs": "Olive patches on leaves and corky spots on apples.",
+    "today": "Check both leaf surfaces and fruit for olive spots. Gather fallen apple leaves to reduce carryover.",
+    "prevention": "Shred fallen leaves to speed decay. Plan seasonal pruning to open the canopy so foliage dries sooner.",
+    "source": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/apple-scab-fruit-fact-sheet",
+    "source_title": "Apple Scab Fruit Fact Sheet | Cornell IPM Fact Sheet",
+    "crop": "Apple"
+  },
+  "Apple___Black_rot": {
+    "condition": "Apple black rot and frogeye leaf spot",
+    "category": "Fungal",
+    "signs": "Round leaf spots with pale centers, dark fruit rot or sunken bark.",
+    "today": "Check for shriveled apples and dead branches. Collect old fruit and ask an orchard adviser to assess any bark cankers.",
+    "prevention": "Include dead wood removal in annual pruning. Keep trees healthy with balanced nutrition based on local recommendations.",
+    "source": "https://extension.unh.edu/resource/frogeye-leaf-spot-black-rot-apple-0",
+    "source_title": "Frogeye leaf spot and black rot on Apple | Extension",
+    "crop": "Apple"
+  },
+  "Apple___Cedar_apple_rust": {
+    "condition": "Cedar apple rust",
+    "category": "Fungal",
+    "signs": "Bright orange spots on apple leaves, sometimes with tube-like structures underneath.",
+    "today": "Look for orange leaf spots and check nearby junipers for round galls. Photograph both for identification.",
+    "prevention": "Choose rust-resistant apple varieties. On your own junipers, ask about pruning confirmed galls before orange growth emerges.",
+    "source": "https://extension.illinois.edu/plant-problems/cedar-apple-rust",
+    "source_title": "Cedar Apple Rust | Plant Problems | Illinois Extension | Illinois",
+    "crop": "Apple"
+  },
+  "Apple___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially apple leaves and fruit.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Apple"
+  },
+  "Blueberry___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially blueberry shoots and developing berries.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Blueberry"
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "condition": "Cherry powdery mildew",
+    "category": "Fungal",
+    "signs": "White web-like patches on tender shoots, leaves or fruit.",
+    "today": "Inspect new leaves deep inside the tree and check developing cherries. If fruit or young shoots are affected, seek orchard advice promptly.",
+    "prevention": "Inspect tender inner shoots regularly from petal fall onward. Discuss a prevention plan before fruit develops next season.",
+    "source": "https://ipm.ucanr.edu/agriculture/cherry/powdery-mildew/",
+    "source_title": "Powdery Mildew / Cherry / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+    "crop": "Cherry"
+  },
+  "Cherry_(including_sour)___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially cherry shoots and fruit.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Cherry"
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "condition": "Gray leaf spot of corn",
+    "category": "Fungal",
+    "signs": "Long rectangular gray or tan patches bounded by veins.",
+    "today": "Check lower leaves and the leaves near the ear. Photograph rectangular lesions and record how far up the plant they extend.",
+    "prevention": "Rotate with a non-corn crop and choose hybrids rated for gray leaf spot resistance.",
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn",
+    "source_title": "Gray leaf spot on corn | UMN Extension",
+    "crop": "Corn"
+  },
+  "Corn_(maize)___Common_rust_": {
+    "condition": "Common rust of corn",
+    "category": "Fungal",
+    "signs": "Raised cinnamon-brown pustules on both sides of leaves.",
+    "today": "Check both sides of several leaves. Ask a crop adviser to distinguish common rust from southern rust if pustules are mostly on top.",
+    "prevention": "Choose hybrids with common rust resistance and scout for the first pustules on young plants.",
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn",
+    "source_title": "Common rust on corn | UMN Extension",
+    "crop": "Corn"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "condition": "Northern corn leaf blight",
+    "category": "Fungal",
+    "signs": "Long cigar-shaped gray-green or tan patches.",
+    "today": "Check whether long lesions have reached ear leaves. Seek a field assessment if they appear near flowering.",
+    "prevention": "Select resistant hybrids and rotate away from corn to reduce infected crop residue.",
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight",
+    "source_title": "Northern corn leaf blight | UMN Extension",
+    "crop": "Corn"
+  },
+  "Corn_(maize)___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially corn leaves near the ears.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Corn"
+  },
+  "Grape___Black_rot": {
+    "condition": "Grape black rot",
+    "category": "Fungal",
+    "signs": "Tan leaf spots with tiny black dots and hard, shriveled berries.",
+    "today": "Check clusters and the ground for dried black berries. Collect mummified fruit and keep it out of the vineyard.",
+    "prevention": "Clear remaining old clusters before growth resumes. Train vines for airflow and consider resistant varieties.",
+    "source": "https://extension.umaine.edu/ipm/ipddl/publications/5106e/",
+    "source_title": "Black Rot of Grape - Cooperative Extension: Insect Pests, Ticks and Plant Diseases - University of Maine Cooperative Extension",
+    "crop": "Grape"
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "condition": "Esca or grape black measles",
+    "category": "Fungal trunk disease complex",
+    "signs": "Striped yellow or red leaf areas between veins, sometimes with dark specks on berries.",
+    "today": "Mark affected vines and photograph leaves and clusters. Ask a viticulture specialist to check the trunk before making major cuts. Sprays cannot cure established wood infection.",
+    "prevention": "Plan pruning with a local adviser to limit exposure of fresh wounds to rain. Monitor marked vines each season.",
+    "source": "https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/",
+    "source_title": "Esca (Black Measles) / Grape / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+    "crop": "Grape"
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "condition": "Grape leaf blight or Isariopsis leaf spot",
+    "category": "Fungal",
+    "signs": "Dark leaf spots with brownish growth beneath them and early leaf drop.",
+    "today": "Inspect the undersides of spotted leaves near the shoot base. Collect fallen leaves and confirm the cause before removing live foliage.",
+    "prevention": "Clear fallen grape leaves before the next season and check lower foliage regularly for new spots.",
+    "source": "https://www.pref.ibaraki.jp/nourinsuisan/nosose/byobo/boujosidou/shiryoshitsu/shiryo-budokappan.html",
+    "source_title": "ブドウ-褐斑病／茨城県",
+    "crop": "Grape"
+  },
+  "Grape___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially grape leaves and clusters.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Grape"
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "condition": "Citrus greening (huanglongbing)",
+    "category": "Bacterial",
+    "signs": "Uneven blotchy yellowing and small, misshapen or unevenly colored fruit.",
+    "today": "Contact your local plant health authority promptly. Keep the tree and cuttings in place. Send photos first. There is no established cure for infected trees.",
+    "prevention": "Use approved citrus nursery stock and follow local rules for moving citrus material. Watch new growth for citrus psyllids.",
+    "source": "https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-greening-and-asian-citrus-psyllid",
+    "source_title": "Citrus Greening and Asian Citrus Psyllid | APHIS",
+    "crop": "Orange"
+  },
+  "Peach___Bacterial_spot": {
+    "condition": "Peach bacterial spot",
+    "category": "Bacterial",
+    "signs": "Small dark spots that may leave holes in leaves, with pitting on peaches.",
+    "today": "Check fruit for pits and leaves for holes after rainy periods. Have a fruit specialist distinguish bacterial spot from other shot-hole symptoms.",
+    "prevention": "Choose less susceptible varieties. Follow local nutrient recommendations to maintain tree health.",
+    "source": "https://www.aces.edu/blog/topics/crop-production/bacterial-spot-treatment-in-peaches/",
+    "source_title": "Bacterial Spot Treatment in Peaches - Alabama Cooperative Extension System",
+    "crop": "Peach"
+  },
+  "Peach___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially peach leaves and fruit.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Peach"
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "condition": "Bell pepper bacterial spot",
+    "category": "Bacterial",
+    "signs": "Small dark leaf spots and rough raised lesions on peppers.",
+    "today": "Water at soil level. Inspect peppers for raised spots and avoid handling the foliage while wet.",
+    "prevention": "Use disease-free transplants or tested seed. Rotate away from peppers and use drip irrigation.",
+    "source": "https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/",
+    "source_title": "Bacterial Spot / Peppers / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+    "crop": "Bell pepper"
+  },
+  "Pepper,_bell___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially pepper leaves and fruit.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Bell pepper"
+  },
+  "Potato___Early_blight": {
+    "condition": "Potato early blight",
+    "category": "Fungal",
+    "signs": "Dark concentric rings on older leaves, often starting near the soil.",
+    "today": "Inspect lower leaves for rings. Water at the base and avoid working through the crop while leaves are wet.",
+    "prevention": "Rotate with unrelated crops and control volunteer potatoes. Use healthy seed potatoes next season.",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+    "source_title": "Early blight in tomato and potato | UMN Extension",
+    "crop": "Potato"
+  },
+  "Potato___Late_blight": {
+    "condition": "Potato late blight",
+    "category": "Oomycete",
+    "signs": "Fast-growing water-soaked areas, sometimes with white growth below the margins.",
+    "today": "Contact a local crop adviser promptly if lesions are expanding. Avoid moving suspect foliage or tubers until advised. Check nearby tomatoes too.",
+    "prevention": "Use certified seed potatoes. Control volunteer potatoes and avoid prolonged leaf wetness.",
+    "source": "https://homegarden.cahnr.uconn.edu/factsheets/late-blight-of-tomato-and-potato/",
+    "source_title": "Late Blight of Tomato and Potato | Home Garden Education Office | College of Agriculture, Health and Natural Resources | University of Connecticut",
+    "crop": "Potato"
+  },
+  "Potato___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially lower potato leaves and stems.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Potato"
+  },
+  "Raspberry___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially raspberry canes and leaves.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Raspberry"
+  },
+  "Soybean___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially soybean leaves and pods.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Soybean"
+  },
+  "Squash___Powdery_mildew": {
+    "condition": "Squash powdery mildew",
+    "category": "Fungal",
+    "signs": "Powdery white patches on older leaves, stalks or stems.",
+    "today": "Check older leaves on both sides. Compare patches with the normal silvery markings of some squash varieties before treating.",
+    "prevention": "Choose resistant varieties, allow space between plants and manage weeds to improve airflow.",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
+    "source_title": "Powdery mildew of cucurbits | UMN Extension",
+    "crop": "Squash"
+  },
+  "Strawberry___Leaf_scorch": {
+    "condition": "Strawberry leaf scorch",
+    "category": "Fungal",
+    "signs": "Small purple spots merge and leaf edges turn brown and curl.",
+    "today": "Inspect older leaves for clusters of purple spots. Reduce prolonged leaf wetness by adjusting watering times.",
+    "prevention": "Use sunny sites with good air circulation. Space plants and control weeds so the leaves dry quickly.",
+    "source": "https://content.ces.ncsu.edu/leaf-scorch-of-strawberry",
+    "source_title": "Leaf Scorch of Strawberry | NC State Extension Publications",
+    "crop": "Strawberry"
+  },
+  "Strawberry___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially strawberry leaves and crowns.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Strawberry"
+  },
+  "Tomato___Bacterial_spot": {
+    "condition": "Tomato bacterial spot",
+    "category": "Bacterial",
+    "signs": "Dark leaf spots and small rough raised scabs on tomatoes.",
+    "today": "Wait until plants dry before tying or pruning. Clean tools between plants and check fruit for raised lesions.",
+    "prevention": "Start with tested seed or healthy transplants. Keep irrigation off leaves and rotate away from tomatoes and peppers.",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper",
+    "source_title": "Bacterial spot of tomato and pepper | UMN Extension",
+    "crop": "Tomato"
+  },
+  "Tomato___Early_blight": {
+    "condition": "Tomato early blight",
+    "category": "Fungal",
+    "signs": "Dark rings on lower leaves with surrounding yellow tissue.",
+    "today": "Water at the soil line and keep hands and tools off wet leaves. Check the oldest leaves for ring-shaped spots.",
+    "prevention": "Use mulch to limit soil splash. Stake tomatoes and provide enough spacing for leaves to dry.",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+    "source_title": "Early blight in tomato and potato | UMN Extension",
+    "crop": "Tomato"
+  },
+  "Tomato___Late_blight": {
+    "condition": "Tomato late blight",
+    "category": "Oomycete",
+    "signs": "Rapidly spreading irregular dark patches on leaves or stems and firm brown fruit lesions.",
+    "today": "If patches are expanding quickly, contact local extension promptly. Keep affected material in place until advised and check nearby potatoes.",
+    "prevention": "Use healthy transplants, space and support tomatoes for airflow, and water the soil directly.",
+    "source": "https://homegarden.cahnr.uconn.edu/factsheets/late-blight-of-tomato-and-potato/",
+    "source_title": "Late Blight of Tomato and Potato | Home Garden Education Office | College of Agriculture, Health and Natural Resources | University of Connecticut",
+    "crop": "Tomato"
+  },
+  "Tomato___Leaf_Mold": {
+    "condition": "Tomato leaf mold",
+    "category": "Fungal",
+    "signs": "Yellow patches above olive-colored growth on the underside of leaves.",
+    "today": "Check beneath yellow areas. Ventilate covered growing spaces and avoid wetting the leaves.",
+    "prevention": "Space and train plants for airflow. Use drip irrigation and clean reusable supports between crops.",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold",
+    "source_title": "Tomato leaf mold | UMN Extension",
+    "crop": "Tomato"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "condition": "Septoria leaf spot of tomato",
+    "category": "Fungal",
+    "signs": "Numerous small pale-centered spots with dark rims and tiny black dots.",
+    "today": "Inspect older leaves for black dots inside pale spots. Avoid splashing water onto lower foliage.",
+    "prevention": "Keep soil mulched and support plants so lower leaves stay away from the soil.",
+    "source": "https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes",
+    "source_title": "Septoria Leaf Spot of Tomatoes | University of Maryland Extension",
+    "crop": "Tomato"
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "condition": "Two-spotted spider mite damage",
+    "category": "Mite pest",
+    "signs": "Pinpoint pale speckles, gray foliage and sometimes fine webbing.",
+    "today": "Use a hand lens to inspect leaf undersides for moving mites. Check nearby tomatoes before assuming a fungal disease.",
+    "prevention": "Inspect new transplants for mites before bringing them near the crop. Water consistently to reduce plant stress.",
+    "source": "https://hgic.clemson.edu/factsheet/tomato-insect-pests/",
+    "source_title": "Tomato Insect Pests | Home & Garden Information Center",
+    "crop": "Tomato"
+  },
+  "Tomato___Target_Spot": {
+    "condition": "Tomato target spot",
+    "category": "Fungal",
+    "signs": "Brown leaf lesions with rings and sunken spots on fruit inside the canopy.",
+    "today": "Inspect inner foliage and shaded fruit. Ask a plant clinic to distinguish target spot from early blight before choosing treatment.",
+    "prevention": "Choose clean transplants, manage weeds and discuss crop rotation with a local adviser.",
+    "source": "https://ask.ifas.ufl.edu/publication/PP351/pdf",
+    "source_title": "Target Spot of Tomato in Florida",
+    "crop": "Tomato"
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "condition": "Tomato yellow leaf curl",
+    "category": "Viral",
+    "signs": "Young leaves turn yellow at the edges and curl upward, with reduced growth.",
+    "today": "Inspect leaf undersides for whiteflies. Keep suspect transplants away from healthy tomatoes and seek confirmation. Infected plants have no curative treatment.",
+    "prevention": "Choose healthy transplants and locally suitable resistant varieties. Control weeds and monitor whiteflies early.",
+    "source": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/",
+    "source_title": "Tomato Yellow Leaf Curl / Tomato / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+    "crop": "Tomato"
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "condition": "Tomato mosaic",
+    "category": "Viral",
+    "signs": "Mottled light and dark green leaves, distortion or stunted growth.",
+    "today": "Pause handling suspect plants. Wash hands and clean tools before touching other tomatoes. Seek confirmation because similar mosaic viruses look alike.",
+    "prevention": "Use certified disease-free seed and resistant varieties. Keep tools clean between plants and avoid sharing suspect seedlings.",
+    "source": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-TMV-ToMV",
+    "source_title": "Tomato and Tobacco Mosaic Virus | USU",
+    "crop": "Tomato"
+  },
+  "Tomato___healthy": {
+    "condition": "Healthy appearance",
+    "category": "Healthy",
+    "signs": "No supported disease detected in this photo. Other problems can be missed.",
+    "today": "Check the rest of the plant, especially lower tomato leaves and fruit.",
+    "prevention": "Keep a dated photo for comparison. If symptoms appear, seek a local assessment before treating.",
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "source_title": "PlantVillage label reference only. General observation guidance.",
+    "crop": "Tomato"
+  }
+}

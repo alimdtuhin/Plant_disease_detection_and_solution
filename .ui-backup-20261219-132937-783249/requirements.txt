@@ -1,0 +1,12 @@
+notebook>=7
+jupyterlab
+ipykernel
+pillow
+pandas
+numpy
+matplotlib
+scikit-learn
+torch
+torchvision
+streamlit>=1.45
+reportlab
